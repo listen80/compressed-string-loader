@@ -42,10 +42,11 @@ module.exports = {
 1. 移除type属性的默认值，简化常见属性
 
 ## 测试结果
+
+> 以下压缩率为在仓库内置示例文件（`demo.html` / `footer.html` / `json.html`）上的历史实测值，仅作参考；真实压缩比例取决于模板内容与空白、注释占比，越复杂的文件压缩效果通常越明显。
+
 `npm run test`
 
 demo.html rate:  65.36%
 footer.html rate:  70.84%
 json.html rate:  82.03%
-> 测试发现大概30%的体积减小（仅供参考）
-> 越是复杂的文件体积压缩效果越明显
