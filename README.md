@@ -1,5 +1,11 @@
 # compressed-string-loader
 
+Webpack loader：压缩 HTML / TPL 模板字符串后加载，减少打包体积与传输体积。
+
+## 预览
+
+<https://listen80.github.io/compressed-string-loader/>
+
 ## 安装
 `npm install compressed-string-loader --save-dev`  
 or  
