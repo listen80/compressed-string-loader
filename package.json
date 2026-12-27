@@ -3,6 +3,9 @@
     "name": "listen80"
   },
   "main": "index.js",
+  "files": [
+    "index.js"
+  ],
   "maintainers": [
     {
       "email": "13631624455@163.com",
@@ -21,7 +24,7 @@
     "string",
     "compress",
     "html",
-    "json"
+    "tpl"
   ],
   "repository": {
     "type": "git",
